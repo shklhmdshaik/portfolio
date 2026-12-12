@@ -4,7 +4,7 @@ import brandLogo from "../assets/images/shakeel_logo.png";
 export const SITE_METADATA = {
   brandName: "Shakeel Ahmed",
   fullName: "Shakeel Ahmed",
-  roleTitle: "React JS Developer | Front End Developer",
+  roleTitle: "Frontend Developer",
   logo: brandLogo,
   logoAlt: "Shakeel Ahmed Logo",
   defaultTheme: "dark",
@@ -78,28 +78,23 @@ export const HERO_DATA = {
   sectionId: "home",
   greetingBadge: "6+ Years Experience • Dubai, United Arab Emirates",
   fullName: "Shakeel Ahmed",
-  roles: [
-    "React JS Developer",
-    "Front End Developer",
-    "JavaScript",
-    "HTML5",
-    "CSS3",
-  ],
+  primaryRole: "Frontend Developer",
+  roles: ["React.js", "Next.js", "TypeScript", "Tailwind CSS"],
   summary:
-    "Front End Developer with over 6+ years of experience building responsive, user-centric web applications using Next.js, React.js, TypeScript, Tailwind CSS, shadcn/ui, Zustand, JavaScript (ES6), HTML5, CSS3, SASS/SCSS, Bootstrap, and Redux.",
+    "Building scalable, responsive and high-performance web applications with modern frontend technologies.",
   profileImage,
-  profileImageAlt: "Shakeel Ahmed - React JS & Front End Developer",
+  profileImageAlt: "Shakeel Ahmed - Frontend Developer",
   quickHighlights: [
-    { icon: "code", text: "Next.js, React.js & TypeScript" },
-    { icon: "layers", text: "Redux, Zustand & Context API" },
-    { icon: "checkCircle", text: "Tailwind CSS, shadcn/ui & Bootstrap" },
+    { icon: "code", text: "React.js & Next.js" },
+    { icon: "layers", text: "TypeScript & Modern State Management" },
+    { icon: "checkCircle", text: "Tailwind CSS & Responsive UI" },
   ],
   primaryCta: {
     label: "View Projects",
     href: "#projects",
   },
   secondaryCta: {
-    label: "Let's Talk",
+    label: "Contact Me",
     href: "#contact",
   },
 };
@@ -109,32 +104,32 @@ export const ABOUT_DATA = {
   badge: "Summary",
   title: "About Me",
   subtitle:
-    "Front End Developer with over 6+ years of experience building scalable, reusable, and performance-optimized user interfaces.",
+    "Frontend expertise focused on building maintainable, scalable and user-friendly digital experiences.",
   paragraphs: [
-    "Front End Developer with over 6+ years of experience building responsive, user-centric web applications. Experienced in developing modern web solutions using Next.js, React.js, TypeScript, Tailwind CSS, shadcn/ui, Zustand, JavaScript (ES6), HTML5, CSS3, SASS/SCSS, Bootstrap, and Redux. Skilled in creating scalable, reusable, and performance-optimized user interfaces with a strong focus on user experience, accessibility, and maintainability.",
-    "Hands-on experience developing SEO-friendly and high-performance applications with Next.js, implementing responsive designs, integrating REST APIs, and managing application state. Experienced in working with Contentful CMS to create, update, and manage dynamic content, page sections, and reusable content components. Proficient in translating UI/UX designs and wireframes into pixel-perfect interfaces using modern front-end development practices.",
-    "Experienced in building reusable component libraries, interactive cards, and mobile-first layouts while ensuring cross-browser compatibility and optimal performance. Strong understanding of Git-based workflows and Agile/Scrum methodologies, with the ability to collaborate effectively across cross-functional teams and independently deliver high-quality features in fast-paced development environments. Passionate about learning new technologies, improving development processes, and delivering scalable front-end solutions that drive business value.",
+    "Frontend Developer with 6+ years of experience building responsive, scalable and user-focused web applications.",
+    "Experienced in React.js, Next.js, TypeScript, JavaScript and Tailwind CSS, with hands-on experience integrating REST APIs, CMS platforms and modern frontend architectures.",
+    "Passionate about building reusable components, improving application performance, writing maintainable code and delivering seamless user experiences.",
   ],
   highlights: [
     {
       value: "6+",
       label: "Years of Experience",
-      detail: "Front-End Web Development",
+      detail: "Frontend Development",
     },
     {
-      value: "4",
+      value: "3",
       label: "Companies",
-      detail: "WeStay, Careersmith, Cognizant & CodeOn",
+      detail: "Westay, Cognizant & CodeOn",
     },
     {
       value: "15+",
       label: "Core Technologies",
-      detail: "Next.js, React.js, TypeScript & UI",
+      detail: "Frontend, APIs & CMS",
     },
     {
-      value: "100%",
-      label: "Responsive & Agile",
-      detail: "Cross-Browser & Mobile-First",
+      value: "2",
+      label: "Languages",
+      detail: "English & Arabic Interfaces",
     },
   ],
   pillars: [
@@ -177,12 +172,14 @@ export const EXPERIENCE_DATA = {
       location: "Dubai, United Arab Emirates",
       focus: "WeStay • Dubai, United Arab Emirates",
       summary:
-        "Developed customer-facing, Admin, and Catalogue applications using Next.js, React, TypeScript, Tailwind CSS, and Zustand. Integrated REST APIs using Axios, implementing CRUD operations, authentication, search, filtering, loading/error handling, and complex business workflows.",
+        "Developed customer-facing, Admin and Catalogue applications using Next.js, React and TypeScript.",
       achievements: [
-        "Built reusable and responsive UI components using Tailwind CSS, shadcn/ui, and Radix UI.",
-        "Developed property management, booking, customer, pricing, CMS, media, and approval/review workflows.",
-        "Integrated Contentful CMS, Mapbox, Azure Blob Storage, and implemented multilingual English/Arabic RTL support.",
-        "Worked on performance optimization using SSR, dynamic imports, lazy loading, image optimization, and Core Web Vitals.",
+        "Built reusable and responsive components using Tailwind CSS, shadcn/ui and Radix UI.",
+        "Integrated REST APIs using Axios and managed application state with Zustand.",
+        "Worked with Contentful CMS, Mapbox and Azure Blob Storage.",
+        "Implemented English and Arabic interfaces with RTL support.",
+        "Improved application performance through SSR, lazy loading and image optimization.",
+        "Developed property, booking, customer, pricing, CMS and approval workflows.",
       ],
       technologies: [
         "Next.js",
@@ -197,30 +194,6 @@ export const EXPERIENCE_DATA = {
         "Mapbox",
         "Azure Blob Storage",
         "English/Arabic RTL",
-      ],
-    },
-    {
-      id: "exp-careersmith",
-      company: "Careersmith Edu Tech Pvt Ltd",
-      role: "React Js Developer",
-      period: "June 2024 - June 2025 (1 year 1 month)",
-      location: "Tirupati, Andhra Pradesh, India",
-      focus: "Careersmith Edu Tech Pvt Ltd • Tirupati, Andhra Pradesh, India",
-      summary:
-        "Engineered dynamic and responsive web applications using React JS, enhancing the user experience across multiple devices.",
-      achievements: [
-        "Developed reusable components that improved code maintainability and optimized overall application performance.",
-        "Integrated RESTful APIs and collaborated closely with UX and backend teams to ensure seamless and efficient user interfaces.",
-        "Ensured cross-browser compatibility and conducted rigorous unit testing to maintain high quality standards.",
-        "Followed Agile methodology and managed version control effectively using Git to facilitate smooth project workflows.",
-      ],
-      technologies: [
-        "React.js",
-        "JavaScript (ES6)",
-        "RESTful APIs",
-        "Unit Testing",
-        "Git",
-        "Agile / Scrum",
       ],
     },
     {
@@ -520,5 +493,5 @@ export const FOOTER_DATA = {
   copyrightName: "Shakeel Ahmed",
   rightsText: "All rights reserved.",
   tagline:
-    "React JS Developer | Front End Developer • Dubai, United Arab Emirates",
+    "Frontend Developer • Dubai, United Arab Emirates",
 };

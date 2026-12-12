@@ -6,13 +6,13 @@
 }
 
 .section-block {
-  padding: 1.5rem 0 4rem;
+  padding: 2rem 0 5rem;
   scroll-margin-top: 62px;
 }
 
 @media (max-width: 991.98px) {
   .section-block {
-    padding: 1.25rem 0 3rem;
+    padding: 1.25rem 0 3.25rem;
     scroll-margin-top: 58px;
   }
 }
@@ -161,8 +161,8 @@
 
 /* Hero Section */
 .hero-section {
-  padding-top: 6.25rem;
-  padding-bottom: 4rem;
+  padding-top: 7rem;
+  padding-bottom: 5rem;
 }
 
 .hero-card {
@@ -172,6 +172,34 @@
   box-shadow: var(--shadow-soft);
   position: relative;
   overflow: hidden;
+}
+
+.hero-primary-role {
+  color: var(--accent-cyan-bright);
+  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+  font-weight: 750;
+  margin-bottom: 0;
+}
+
+.hero-title {
+  font-weight: 800;
+  font-size: clamp(2.1rem, 4.2vw, 3.2rem);
+  color: var(--text-main);
+}
+
+.hero-role-pill {
+  display: inline-flex;
+  align-items: center;
+  color: var(--text-secondary-body);
+  font-weight: 600;
+  font-size: 1.08rem;
+}
+
+.hero-summary {
+  color: var(--text-secondary-body);
+  font-size: 1.12rem;
+  line-height: 1.75;
+  max-width: 640px;
 }
 
 .hero-avatar-wrapper {
@@ -197,30 +225,10 @@
   display: block;
 }
 
-.hero-title {
-  font-weight: 800;
-  font-size: clamp(2.1rem, 4.2vw, 3.2rem);
-  color: var(--text-main);
-}
-
-.hero-role-pill {
-  display: inline-flex;
-  align-items: center;
-  color: var(--accent-cyan-bright);
-  font-weight: 600;
-  font-size: 1.04rem;
-}
-
 .hero-role-divider {
   color: var(--text-muted-custom);
   opacity: 0.55;
   margin: 0 0.65rem;
-}
-
-.hero-summary {
-  color: var(--text-secondary-body);
-  font-size: 1.05rem;
-  max-width: 640px;
 }
 
 .hero-feature-chip {
@@ -291,14 +299,15 @@
 /* About Stats & Pillars */
 .about-paragraph {
   color: var(--text-secondary-body);
-  font-size: 0.99rem;
+  font-size: 1.06rem;
+  line-height: 1.75;
 }
 
 .stat-card {
   background: var(--bg-stat);
   border: 1px solid var(--border-subtle);
   border-radius: 0.85rem;
-  padding: 1.2rem 0.95rem;
+  padding: 1.35rem 1rem;
   text-align: center;
   height: 100%;
   transition: border-color 0.25s ease, transform 0.25s ease;
@@ -309,6 +318,17 @@
   transform: translateY(-3px);
 }
 
+.stat-label {
+  font-size: 0.92rem;
+  color: var(--text-main);
+  margin-top: 0.3rem;
+}
+
+.stat-detail {
+  font-size: 0.82rem;
+  color: var(--text-muted-custom);
+}
+
 .stat-value {
   font-family: var(--font-display);
   font-size: 1.85rem;
@@ -317,33 +337,39 @@
   line-height: 1.15;
 }
 
-.stat-label {
-  font-size: 0.86rem;
-  color: var(--text-main);
-  margin-top: 0.3rem;
-}
-
-.stat-detail {
-  font-size: 0.75rem;
-  color: var(--text-muted-custom);
-}
-
 .pillar-title {
-  font-size: 1.1rem;
+  font-size: 1.18rem;
   font-weight: 700;
   color: var(--text-main);
 }
 
 .pillar-description {
-  font-size: 0.91rem;
+  font-size: 0.98rem;
+  line-height: 1.65;
   color: var(--text-muted-custom);
 }
 
 /* Experience Timeline */
 .timeline-focus {
-  font-size: 0.88rem;
+  font-size: 0.98rem;
+  line-height: 1.5;
   font-weight: 600;
   color: var(--accent-cyan-bright);
+}
+
+.project-description {
+  color: var(--text-muted-custom);
+  font-size: 1.02rem;
+  line-height: 1.65;
+}
+
+.project-highlight-item {
+  color: var(--text-secondary-body);
+  font-size: 0.98rem;
+  line-height: 1.6;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
 }
 
 /* Interactive Filter Tabs & Search */
@@ -373,7 +399,9 @@
 
 .project-search-box {
   position: relative;
-  min-width: 260px;
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
 }
 
 .project-search-icon {
@@ -468,12 +496,14 @@
 
 .project-description {
   color: var(--text-muted-custom);
-  font-size: 0.95rem;
+  font-size: 1.02rem;
+  line-height: 1.65;
 }
 
 .project-highlight-item {
   color: var(--text-secondary-body);
-  font-size: 0.9rem;
+  font-size: 0.98rem;
+  line-height: 1.6;
   display: flex;
   align-items: flex-start;
   gap: 0.55rem;
@@ -721,4 +751,67 @@
   color: var(--accent-cyan-bright);
   border-color: var(--border-accent);
   background: var(--bg-badge-soft);
+}
+
+#root,
+.portfolio-wrapper,
+main,
+section,
+article,
+.container,
+.row {
+  max-width: 100%;
+}
+
+html,
+body,
+#root,
+.portfolio-wrapper {
+  overflow-x: hidden;
+}
+
+img,
+svg,
+canvas,
+video {
+  max-width: 100%;
+}
+
+.project-search-box {
+  position: relative;
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
+}
+
+@media (max-width: 575.98px) {
+  .hero-card,
+  .surface-card,
+  .timeline-card,
+  .stat-card {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .hero-role-pill {
+    font-size: 0.98rem;
+  }
+
+  .hero-role-divider {
+    margin: 0 0.35rem;
+  }
+
+  .hero-avatar {
+    width: 170px;
+    height: 170px;
+  }
+
+  .project-search-box {
+    min-width: 0;
+  }
+
+  .scroll-top-btn {
+    right: 1rem;
+    bottom: 1rem;
+  }
 }

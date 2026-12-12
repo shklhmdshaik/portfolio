@@ -27,7 +27,13 @@ function Hero() {
                 {HERO_DATA.greetingBadge}
               </span>
 
-              <h1 className="hero-title mt-2 mb-3">{HERO_DATA.fullName}</h1>
+              <h1 className="hero-title mt-2 mb-2">{HERO_DATA.fullName}</h1>
+
+              {HERO_DATA.primaryRole && (
+                <h2 className="hero-primary-role mb-3">
+                  {HERO_DATA.primaryRole}
+                </h2>
+              )}
 
               <div className="d-flex flex-wrap justify-content-center justify-content-lg-start align-items-center mb-3">
                 {HERO_DATA.roles.map((role, index) => (

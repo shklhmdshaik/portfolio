@@ -39,25 +39,45 @@ export function useScrollSpy(sectionIds = []) {
       clearTimeout(manualScrollTimeoutRef.current);
     }
 
-    const navHeight = getNavbarHeight();
-    const targetTop =
-      id === "home"
-        ? 0
-        : Math.max(0, targetEl.offsetTop - navHeight);
+    const performScroll = () => {
+      const currentTarget = document.getElementById(id);
+      if (!currentTarget) return;
 
-    window.scrollTo({
-      top: targetTop,
-      behavior: "smooth",
-    });
+      const rect = currentTarget.getBoundingClientRect();
+      const targetTop =
+        id === "home"
+          ? 0
+          : Math.max(0, window.scrollY + rect.top - getNavbarHeight());
 
-    if (window.history && window.history.replaceState) {
-      window.history.replaceState(null, "", `#${id}`);
+      window.scrollTo({
+        top: targetTop,
+        behavior: "smooth",
+      });
+
+      if (window.history && window.history.replaceState) {
+        window.history.replaceState(null, "", `#${id}`);
+      }
+    };
+
+    if (typeof window.requestAnimationFrame === "function") {
+      window.requestAnimationFrame(performScroll);
+    } else {
+      performScroll();
     }
 
     manualScrollTimeoutRef.current = setTimeout(() => {
       isManualScrollingRef.current = false;
-    }, 650);
-  }, []);
+
+      const scrollTop = window.scrollY || document.documentElement.scrollTop;
+      const docHeight =
+        document.documentElement.scrollHeight -
+        document.documentElement.clientHeight;
+
+      if (docHeight > 0 && Math.ceil(scrollTop) >= docHeight - 10) {
+        setActiveId(sectionIds[sectionIds.length - 1]);
+      }
+    }, 700);
+  }, [sectionIds]);
 
   useEffect(() => {
     if (typeof window === "undefined") return undefined;
