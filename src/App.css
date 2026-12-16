@@ -815,3 +815,76 @@ video {
     bottom: 1rem;
   }
 }
+
+/* Skill proficiency chips (replaces percentage bars) */
+.skill-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.42rem 0.75rem;
+  border-radius: 999px;
+  background: var(--bg-badge-soft);
+  border: 1px solid var(--border-subtle);
+  max-width: 100%;
+}
+
+.skill-chip-name {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-secondary-body);
+  overflow-wrap: anywhere;
+}
+
+.skill-chip-level {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--accent-cyan-bright);
+  white-space: nowrap;
+}
+
+/* Project meta / availability */
+.project-meta {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--accent-cyan-bright);
+  overflow-wrap: anywhere;
+}
+
+.project-availability {
+  font-size: 0.84rem;
+  font-style: italic;
+  color: var(--text-muted-custom);
+  overflow-wrap: anywhere;
+}
+
+/* Contact overflow safety on mobile */
+.contact-value,
+.contact-label {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.surface-card,
+.surface-card a {
+  min-width: 0;
+  max-width: 100%;
+}
+
+/* Opaque mobile menu so page content does not bleed through */
+@media (max-width: 991.98px) {
+  .nav-container .navbar-collapse {
+    background: var(--bg-nav);
+    border-top: 1px solid var(--border-subtle);
+    margin-top: 0.5rem;
+    padding: 0.5rem 0.25rem 0.75rem;
+    border-radius: 0 0 0.75rem 0.75rem;
+  }
+
+  .nav-container {
+    background: var(--bg-nav);
+  }
+}

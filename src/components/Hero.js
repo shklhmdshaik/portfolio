@@ -3,6 +3,7 @@ import { Container, Row, Col } from "react-bootstrap";
 import { HERO_DATA } from "../constants/portfolioData";
 import Icon from "./common/Icon";
 import SectionWrapper from "./common/SectionWrapper";
+import { downloadResume } from "../constants/resumePdf";
 
 function Hero() {
   return (
@@ -68,6 +69,14 @@ function Hero() {
                   <span>{HERO_DATA.primaryCta.label}</span>
                   <Icon name="arrowUpRight" size={16} />
                 </a>
+                <button
+                  type="button"
+                  onClick={() => downloadResume(HERO_DATA.resumeCta.fileName)}
+                  className="btn-outline-subtle"
+                >
+                  <span>{HERO_DATA.resumeCta.label}</span>
+                  <Icon name="arrowUpRight" size={16} />
+                </button>
                 <a
                   href={HERO_DATA.secondaryCta.href}
                   className="btn-outline-subtle"

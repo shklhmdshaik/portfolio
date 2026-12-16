@@ -25,6 +25,12 @@ function ProjectModal({ project, show, onHide }) {
           <Modal.Title id="project-case-study-title" className="project-title">
             {project.title}
           </Modal.Title>
+          {project.meta && <p className="project-meta mb-0 mt-1">{project.meta}</p>}
+          {project.availability && (
+            <p className="project-availability mb-0 mt-1">
+              {project.availability}
+            </p>
+          )}
         </div>
       </Modal.Header>
 

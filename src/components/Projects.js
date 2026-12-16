@@ -114,6 +114,9 @@ function Projects() {
                     </div>
 
                     <h3 className="project-title mt-2 mb-2">{project.title}</h3>
+                    {project.meta && (
+                      <p className="project-meta mb-2">{project.meta}</p>
+                    )}
                     <p className="project-description mb-3">
                       {project.description}
                     </p>
@@ -141,6 +144,11 @@ function Projects() {
                       ))}
                     </div>
 
+                    {project.availability && (
+                      <p className="project-availability mb-3">
+                        {project.availability}
+                      </p>
+                    )}
                     <button
                       type="button"
                       onClick={() => setSelectedProject(project)}

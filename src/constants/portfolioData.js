@@ -4,7 +4,7 @@ import brandLogo from "../assets/images/shakeel_logo.png";
 export const SITE_METADATA = {
   brandName: "Shakeel Ahmed",
   fullName: "Shakeel Ahmed",
-  roleTitle: "Frontend Developer",
+  roleTitle: "Front-End Developer",
   logo: brandLogo,
   logoAlt: "Shakeel Ahmed Logo",
   defaultTheme: "dark",
@@ -42,6 +42,7 @@ export const UI_LABELS = {
   skills: {
     allCategory: "All Skills",
     proficiencyLabel: "Proficiency",
+    coreStackNote: "Core stack = used daily in current role; Proficient = production experience; Working knowledge = project exposure.",
   },
   contact: {
     copyText: "Copy",
@@ -56,7 +57,7 @@ export const UI_LABELS = {
       emailLabel: "Your Email",
       emailPlaceholder: "e.g., sarah@company.com",
       subjectLabel: "Subject",
-      subjectPlaceholder: "e.g., React JS / Front End Developer Opportunity",
+      subjectPlaceholder: "e.g., React.js / Front-End Developer Opportunity",
       messageLabel: "Message",
       messagePlaceholder:
         "Hi Shakeel, I came across your portfolio and would love to discuss a role...",
@@ -78,12 +79,12 @@ export const HERO_DATA = {
   sectionId: "home",
   greetingBadge: "6+ Years Experience • Dubai, United Arab Emirates",
   fullName: "Shakeel Ahmed",
-  primaryRole: "Frontend Developer",
+  primaryRole: "Front-End Developer",
   roles: ["React.js", "Next.js", "TypeScript", "Tailwind CSS"],
   summary:
-    "Building scalable, responsive and high-performance web applications with modern frontend technologies.",
+    "Building scalable, responsive and high-performance web applications with modern front-end technologies.",
   profileImage,
-  profileImageAlt: "Shakeel Ahmed - Frontend Developer",
+  profileImageAlt: "Shakeel Ahmed - Front-End Developer",
   quickHighlights: [
     { icon: "code", text: "React.js & Next.js" },
     { icon: "layers", text: "TypeScript & Modern State Management" },
@@ -97,6 +98,10 @@ export const HERO_DATA = {
     label: "Contact Me",
     href: "#contact",
   },
+  resumeCta: {
+    label: "Download Resume",
+    fileName: "Shakeel-Ahmed-Front-End-Developer-Resume.pdf",
+  },
 };
 
 export const ABOUT_DATA = {
@@ -104,32 +109,33 @@ export const ABOUT_DATA = {
   badge: "Summary",
   title: "About Me",
   subtitle:
-    "Frontend expertise focused on building maintainable, scalable and user-friendly digital experiences.",
+    "Front-End expertise focused on building maintainable, scalable and user-friendly digital experiences.",
   paragraphs: [
-    "Frontend Developer with 6+ years of experience building responsive, scalable and user-focused web applications.",
-    "Experienced in React.js, Next.js, TypeScript, JavaScript and Tailwind CSS, with hands-on experience integrating REST APIs, CMS platforms and modern frontend architectures.",
+    "Front-End Developer with 6+ years of experience building responsive, scalable and user-focused web applications.",
+    "Experienced in React.js, Next.js, TypeScript, JavaScript and Tailwind CSS, with hands-on experience integrating REST APIs, CMS platforms and modern front-end architectures.",
     "Passionate about building reusable components, improving application performance, writing maintainable code and delivering seamless user experiences.",
+    "Early career: worked in the core mechanical field from 2007 to 2017 across multiple companies in India, including 2.5 years in Oman, before moving into front-end development.",
   ],
   highlights: [
     {
       value: "6+",
       label: "Years of Experience",
-      detail: "Frontend Development",
+      detail: "Front-End Development",
     },
     {
-      value: "3",
+      value: "4",
       label: "Companies",
-      detail: "Westay, Cognizant & CodeOn",
+      detail: "WeStay, Careersmith, Cognizant & CodeOn",
     },
     {
-      value: "15+",
-      label: "Core Technologies",
-      detail: "Frontend, APIs & CMS",
+      value: "26",
+      label: "Technologies & Skills",
+      detail: "Front-End, APIs & CMS",
     },
     {
-      value: "2",
-      label: "Languages",
-      detail: "English & Arabic Interfaces",
+      value: "EN/AR",
+      label: "RTL Interfaces",
+      detail: "English & Arabic UI Development",
     },
   ],
   pillars: [
@@ -162,17 +168,17 @@ export const EXPERIENCE_DATA = {
   badge: "Career Journey",
   title: "Experience",
   subtitle:
-    "Over 6+ years of professional Front-End and React.js development experience.",
+    "6+ years of professional Front-End and React.js development experience.",
   timeline: [
     {
       id: "exp-westay",
       company: "WeStay",
-      role: "Frontend Developer",
+      role: "Front-End Developer",
       period: "November 2025 - Present",
       location: "Dubai, United Arab Emirates",
       focus: "WeStay • Dubai, United Arab Emirates",
       summary:
-        "Developed customer-facing, Admin and Catalogue applications using Next.js, React and TypeScript.",
+        "Developed customer-facing, admin and catalogue applications using Next.js, React.js and TypeScript.",
       achievements: [
         "Built reusable and responsive components using Tailwind CSS, shadcn/ui and Radix UI.",
         "Integrated REST APIs using Axios and managed application state with Zustand.",
@@ -197,17 +203,42 @@ export const EXPERIENCE_DATA = {
       ],
     },
     {
+      id: "exp-careersmith",
+      company: "Careersmith Edutech",
+      role: "React.js Developer",
+      period: "June 2024 - June 2025 (1 year 1 month)",
+      location: "Chennai, India",
+      focus: "Careersmith Edutech • Chennai, India",
+      summary:
+        "Developed responsive web applications using React.js and Next.js, improving user engagement by 20%.",
+      achievements: [
+        "Built 15+ reusable UI components using React Hooks, Context API, and Redux, reducing development time for future modules by 30%.",
+        "Implemented SSR, SSG, and ISR for SEO-friendly, high-performance applications.",
+        "Integrated REST APIs and collaborated with design and backend teams to deliver responsive, pixel-perfect UI.",
+      ],
+      technologies: [
+        "React.js",
+        "Next.js",
+        "JavaScript",
+        "Redux",
+        "Context API",
+        "React Hooks",
+        "REST APIs",
+        "SSR / SSG / ISR",
+      ],
+    },
+    {
       id: "exp-cognizant",
       company: "Cognizant",
       role: "UI Developer",
       period: "February 2021 - January 2024 (3 years)",
-      location: "India",
-      focus: "Cognizant • India",
+      location: "Bengaluru, India",
+      focus: "Cognizant • Bengaluru, India",
       summary:
-        "Developed high quality user facing features using JavaScript, HTML5, CSS3, SASS, jQuery, and React JS.",
+        "Developed high-quality, user-facing features using JavaScript, HTML5, CSS3, SASS, jQuery, and React.js.",
       achievements: [
         "Built reusable code and libraries to enhance application speed and ensure cross-browser compatibility.",
-        "Collaborated closely with backend engineers to establish JSON based APIs for seamless data integration.",
+        "Collaborated closely with backend engineers to integrate JSON-based REST APIs for seamless data integration.",
         "Gathered requirements and coordinated with development teams to monitor and track module delivery.",
         "Conducted unit testing to verify module functionality and resolve UI/UX issues effectively.",
       ],
@@ -227,8 +258,8 @@ export const EXPERIENCE_DATA = {
       company: "CodeOn Technologies",
       role: "UI Developer",
       period: "May 2019 - November 2020 (1 year 7 months)",
-      location: "India",
-      focus: "CodeOn Technologies • India",
+      location: "Tirupati, India",
+      focus: "CodeOn Technologies • Tirupati, India",
       summary:
         "Enhanced interactive web components using HTML5, CSS3, and jQuery, implementing animations that improved user experience through various jQuery plugins.",
       achievements: [
@@ -255,19 +286,19 @@ export const SKILLS_DATA = {
   categories: [
     {
       id: "frontend",
-      title: "Frontend & UI Technologies",
+      title: "Front-End & UI Technologies",
       icon: "code",
       skills: [
-        { name: "Next.js", level: 92 },
-        { name: "React.js", level: 95 },
-        { name: "TypeScript", level: 90 },
-        { name: "JavaScript (ES6)", level: 95 },
-        { name: "Tailwind CSS", level: 94 },
-        { name: "shadcn/ui & Radix UI", level: 92 },
-        { name: "HTML5", level: 96 },
-        { name: "CSS3 & SASS / SCSS", level: 94 },
-        { name: "Bootstrap", level: 95 },
-        { name: "jQuery", level: 90 },
+        { name: "Next.js", proficiency: "Core stack" },
+        { name: "React.js", proficiency: "Core stack" },
+        { name: "TypeScript", proficiency: "Core stack" },
+        { name: "JavaScript (ES6)", proficiency: "Core stack" },
+        { name: "Tailwind CSS", proficiency: "Core stack" },
+        { name: "shadcn/ui & Radix UI", proficiency: "Proficient" },
+        { name: "HTML5", proficiency: "Core stack" },
+        { name: "CSS3 & SASS / SCSS", proficiency: "Core stack" },
+        { name: "Bootstrap", proficiency: "Proficient" },
+        { name: "jQuery", proficiency: "Proficient" },
       ],
     },
     {
@@ -275,12 +306,12 @@ export const SKILLS_DATA = {
       title: "State Management, APIs & CMS",
       icon: "server",
       skills: [
-        { name: "Redux", level: 92 },
-        { name: "Context API", level: 95 },
-        { name: "Zustand", level: 92 },
-        { name: "REST APIs & Axios", level: 95 },
-        { name: "Contentful CMS", level: 90 },
-        { name: "Mapbox & Azure Blob Storage", level: 86 },
+        { name: "Redux", proficiency: "Core stack" },
+        { name: "Context API", proficiency: "Proficient" },
+        { name: "Zustand", proficiency: "Proficient" },
+        { name: "REST APIs & Axios", proficiency: "Core stack" },
+        { name: "Contentful CMS", proficiency: "Proficient" },
+        { name: "Mapbox & Azure Blob Storage", proficiency: "Working knowledge" },
       ],
     },
     {
@@ -288,11 +319,11 @@ export const SKILLS_DATA = {
       title: "Tools & Workflow",
       icon: "tools",
       skills: [
-        { name: "Visual Studio Code", level: 96 },
-        { name: "Git & SVN", level: 94 },
-        { name: "Chrome DevTools", level: 92 },
-        { name: "Agile / Scrum", level: 95 },
-        { name: "Unit Testing", level: 88 },
+        { name: "Visual Studio Code", proficiency: "Proficient" },
+        { name: "Git & SVN", proficiency: "Proficient" },
+        { name: "Chrome DevTools", proficiency: "Proficient" },
+        { name: "Agile / Scrum", proficiency: "Proficient" },
+        { name: "Unit Testing", proficiency: "Working knowledge" },
       ],
     },
     {
@@ -300,11 +331,11 @@ export const SKILLS_DATA = {
       title: "Web Standards & Optimization",
       icon: "layers",
       skills: [
-        { name: "SSR, Lazy Loading & Core Web Vitals", level: 92 },
-        { name: "Reusable Component Libraries", level: 95 },
-        { name: "Multilingual (English/Arabic RTL)", level: 92 },
-        { name: "Responsive & Mobile-First Layouts", level: 96 },
-        { name: "Cross-Browser Compatibility", level: 95 },
+        { name: "SSR, Lazy Loading & Core Web Vitals", proficiency: "Proficient" },
+        { name: "Reusable Component Libraries", proficiency: "Proficient" },
+        { name: "Multilingual (English/Arabic RTL)", proficiency: "Proficient" },
+        { name: "Responsive & Mobile-First Layouts", proficiency: "Core stack" },
+        { name: "Cross-Browser Compatibility", proficiency: "Proficient" },
       ],
     },
   ],
@@ -329,6 +360,8 @@ export const PROJECTS_DATA = {
       id: "westay-platform",
       title: "WeStay Customer, Admin & Catalogue Applications",
       category: "Next.js",
+      meta: "Front-End Developer • WeStay • Nov 2025 – Present",
+      availability: "Company product — live link and further details on request",
       filterTags: ["Next.js", "React.js"],
       stack: [
         "Next.js",
@@ -344,7 +377,7 @@ export const PROJECTS_DATA = {
         "Azure Blob Storage",
       ],
       description:
-        "Customer-facing, Admin, and Catalogue web applications built with Next.js, React, TypeScript, Tailwind CSS, and Zustand with multilingual English/Arabic RTL support.",
+        "Customer-facing, admin, and catalogue web applications built with Next.js, React.js, TypeScript, Tailwind CSS, and Zustand with multilingual English/Arabic RTL support.",
       highlights: [
         "Developed property management, booking, customer, pricing, CMS, media, and approval/review workflows.",
         "Integrated Contentful CMS, Mapbox, Azure Blob Storage, and REST APIs using Axios with authentication, search, filtering, and CRUD operations.",
@@ -361,6 +394,8 @@ export const PROJECTS_DATA = {
       id: "lms",
       title: "Learning Management System (LMS)",
       category: "EdTech",
+      meta: "React.js Developer • EdTech platform",
+      availability: "Client project — live link and further details on request",
       filterTags: ["React.js", "EdTech"],
       stack: ["React.js", "JavaScript (ES6)", "Context API", "REST APIs", "CSS3", "Bootstrap"],
       description:
@@ -381,6 +416,8 @@ export const PROJECTS_DATA = {
       id: "clinical-trials",
       title: "Clinical Trials & Translational Science Portal",
       category: "Healthcare",
+      meta: "UI Developer • Healthcare platform",
+      availability: "Client project — live link and further details on request",
       filterTags: ["React.js", "Healthcare"],
       stack: ["React.js", "JavaScript (ES6)", "REST APIs", "SASS", "Bootstrap", "CSS3"],
       description:
@@ -401,6 +438,8 @@ export const PROJECTS_DATA = {
       id: "sip",
       title: "Shared Investigator Platform (SIP)",
       category: "Healthcare",
+      meta: "UI Developer • Healthcare platform",
+      availability: "Client project — live link and further details on request",
       filterTags: ["Healthcare"],
       stack: ["JavaScript", "jQuery", "JSON APIs", "Bootstrap", "CSS3"],
       description:
@@ -420,6 +459,8 @@ export const PROJECTS_DATA = {
       id: "gamessouk",
       title: "Gamessouk E-Commerce Storefront",
       category: "E-Commerce",
+      meta: "Front-End Developer • E-commerce storefront",
+      availability: "Client project — live link and further details on request",
       filterTags: ["E-Commerce"],
       stack: ["JavaScript", "jQuery", "Bootstrap", "CSS3", "HTML5"],
       description:
@@ -449,11 +490,11 @@ export const CONTACT_DATA = {
     {
       id: "phone",
       label: "Phone / WhatsApp",
-      value: "+971 0582828499",
+      value: "+971 58 282 8499",
       copyValue: "+971582828499",
-      href: "tel:+971582828499",
+      href: "https://wa.me/971582828499",
       icon: "phone",
-      isExternal: false,
+      isExternal: true,
       canCopy: true,
     },
     {
@@ -493,5 +534,5 @@ export const FOOTER_DATA = {
   copyrightName: "Shakeel Ahmed",
   rightsText: "All rights reserved.",
   tagline:
-    "Frontend Developer • Dubai, United Arab Emirates",
+    "Front-End Developer • Dubai, United Arab Emirates",
 };

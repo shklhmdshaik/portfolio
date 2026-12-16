@@ -1,6 +1,9 @@
 :root,
 [data-theme="dark"] {
   --bg-base: #060a12;
+  --bs-body-bg: #060a12;
+  --bs-body-color: #f8fafc;
+  color-scheme: dark;
   --bg-surface: #0f172a;
   --bg-page-gradient: radial-gradient(
       ellipse 80% 50% at 50% -15%,
@@ -22,7 +25,7 @@
     rgba(148, 163, 184, 0.1) 1px,
     transparent 1px
   );
-  --bg-nav: rgba(6, 10, 18, 0.84);
+  --bg-nav: rgba(6, 10, 18, 0.97);
   --bg-card: linear-gradient(
     145deg,
     rgba(17, 26, 46, 0.86) 0%,
@@ -69,6 +72,9 @@
 
 [data-theme="light"] {
   --bg-base: #f8fafc;
+  --bs-body-bg: #f8fafc;
+  --bs-body-color: #0f172a;
+  color-scheme: light;
   --bg-surface: #ffffff;
   --bg-page-gradient: radial-gradient(
       ellipse 80% 50% at 50% -15%,
@@ -90,7 +96,7 @@
     rgba(15, 23, 42, 0.07) 1px,
     transparent 1px
   );
-  --bg-nav: rgba(255, 255, 255, 0.88);
+  --bg-nav: rgba(255, 255, 255, 0.97);
   --bg-card: linear-gradient(180deg, #ffffff 0%, #fcfdff 100%);
   --bg-card-hover: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
   --bg-hero: linear-gradient(
@@ -180,4 +186,32 @@ h5,
 h6 {
   font-family: var(--font-display);
   letter-spacing: -0.02em;
+}
+
+/* Explicit theme backgrounds so light mode never inherits a dark page */
+html[data-theme="light"],
+body[data-theme="light"] {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+html[data-theme="dark"],
+body[data-theme="dark"] {
+  background-color: #060a12;
+  color: #f8fafc;
+}
+
+[data-theme="light"] h1,
+[data-theme="light"] h2,
+[data-theme="light"] h3,
+[data-theme="light"] h4,
+[data-theme="light"] h5,
+[data-theme="light"] h6 {
+  color: #0f172a;
+}
+
+[data-theme="light"] p,
+[data-theme="light"] li,
+[data-theme="light"] span {
+  color: inherit;
 }

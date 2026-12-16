@@ -1,10 +1,15 @@
 import React, { useState, useCallback } from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import { CONTACT_DATA, UI_LABELS } from "../constants/portfolioData";
+import {
+  CONTACT_DATA,
+  HERO_DATA,
+  UI_LABELS,
+} from "../constants/portfolioData";
 import SectionHeader from "./common/SectionHeader";
 import SectionWrapper from "./common/SectionWrapper";
 import Icon from "./common/Icon";
 import { useClipboard } from "../hooks/useClipboard";
+import { downloadResume } from "../constants/resumePdf";
 
 const INITIAL_FORM = {
   name: "",
@@ -91,7 +96,7 @@ function Contact() {
                       </div>
                       <div className="min-w-0">
                         <div className="contact-label">{method.label}</div>
-                        <div className="contact-value text-truncate">
+                        <div className="contact-value">
                           {method.value}
                         </div>
                       </div>
@@ -131,6 +136,14 @@ function Contact() {
                   </div>
                 );
               })}
+              <button
+                type="button"
+                onClick={() => downloadResume(HERO_DATA.resumeCta.fileName)}
+                className="btn-accent w-100"
+              >
+                <span>{HERO_DATA.resumeCta.label}</span>
+                <Icon name="arrowUpRight" size={15} />
+              </button>
             </div>
           </Col>
 

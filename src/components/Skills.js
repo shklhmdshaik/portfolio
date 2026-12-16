@@ -23,6 +23,9 @@ function Skills() {
           title={SKILLS_DATA.title}
           subtitle={SKILLS_DATA.subtitle}
         />
+        <p className="project-description mb-4">
+          {UI_LABELS.skills.coreStackNote}
+        </p>
 
         <div
           className="d-flex flex-wrap gap-2 mb-4"
@@ -73,37 +76,21 @@ function Skills() {
                   </h3>
                 </div>
 
-                <div className="d-flex flex-column gap-3">
+                <div className="d-flex flex-wrap gap-2">
                   {category.skills.map((skill) => {
                     const skillName =
                       typeof skill === "string" ? skill : skill.name;
-                    const skillLevel =
-                      typeof skill === "object" && skill.level
-                        ? skill.level
-                        : 90;
-
+                    const proficiency =
+                      typeof skill === "object" ? skill.proficiency : null;
                     return (
-                      <div key={skillName} className="skill-meter-item">
-                        <div className="d-flex justify-content-between align-items-center mb-1">
-                          <span className="skill-meter-name">{skillName}</span>
-                          <span className="skill-meter-percent">
-                            {skillLevel}%
+                      <span key={skillName} className="skill-chip">
+                        <span className="skill-chip-name">{skillName}</span>
+                        {proficiency && (
+                          <span className="skill-chip-level">
+                            {proficiency}
                           </span>
-                        </div>
-                        <div
-                          className="skill-progress-track"
-                          role="progressbar"
-                          aria-valuenow={skillLevel}
-                          aria-valuemin={0}
-                          aria-valuemax={100}
-                          aria-label={`${skillName} ${UI_LABELS.skills.proficiencyLabel}`}
-                        >
-                          <div
-                            className="skill-progress-fill"
-                            style={{ width: `${skillLevel}%` }}
-                          />
-                        </div>
-                      </div>
+                        )}
+                      </span>
                     );
                   })}
                 </div>
